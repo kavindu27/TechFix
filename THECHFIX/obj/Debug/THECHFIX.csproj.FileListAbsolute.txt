@@ -1,0 +1,17 @@
+D:\VSproject\TechFix\THECHFIX\bin\Debug\THECHFIX.exe.config
+D:\VSproject\TechFix\THECHFIX\bin\Debug\THECHFIX.exe
+D:\VSproject\TechFix\THECHFIX\bin\Debug\THECHFIX.pdb
+D:\VSproject\TechFix\THECHFIX\obj\Debug\THECHFIX.csproj.AssemblyReference.cache
+D:\VSproject\TechFix\THECHFIX\obj\Debug\THECHFIX.Form1.resources
+D:\VSproject\TechFix\THECHFIX\obj\Debug\THECHFIX.Properties.Resources.resources
+D:\VSproject\TechFix\THECHFIX\obj\Debug\THECHFIX.csproj.GenerateResource.cache
+D:\VSproject\TechFix\THECHFIX\obj\Debug\THECHFIX.csproj.CoreCompileInputs.cache
+D:\VSproject\TechFix\THECHFIX\obj\Debug\THECHFIX.exe
+D:\VSproject\TechFix\THECHFIX\obj\Debug\THECHFIX.pdb
+D:\VSproject\TechFix\THECHFIX\obj\Debug\THECHFIX.Adminlogin.resources
+D:\VSproject\TechFix\THECHFIX\obj\Debug\THECHFIX.Formfirst.resources
+D:\VSproject\TechFix\THECHFIX\obj\Debug\THECHFIX.SupplierDashboard.resources
+D:\VSproject\TechFix\THECHFIX\obj\Debug\THECHFIX.AdminDashboard.resources
+D:\VSproject\TechFix\THECHFIX\obj\Debug\THECHFIX.selectsupplier.resources
+D:\VSproject\TechFix\THECHFIX\obj\Debug\THECHFIX.supliersform.resources
+D:\VSproject\TechFix\THECHFIX\obj\Debug\THECHFIX.admindasboard2.resources

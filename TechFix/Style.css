@@ -1,0 +1,182 @@
+﻿/* General styling for body */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Arial', sans-serif;
+    background-color: #0d0d0d;
+    color: #fff;
+}
+
+/* Container for layout */
+.container {
+    width: 90%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+}
+
+/* Logo styling */
+.logo img {
+    width: 120px;
+}
+/* Navigation bar styling */
+.navbar {
+    width: 100%;
+    background-color: transparent; /* No background for a minimalistic look */
+    position: relative;
+    padding: 10px 0;
+}
+
+    .navbar ul {
+        list-style-type: none;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        justify-content: center; /* Center the navigation */
+        align-items: center;
+    }
+
+        .navbar ul li {
+            margin-right: 30px; /* Add more space between navigation items */
+        }
+
+            .navbar ul li:last-child {
+                margin-right: 0; /* Remove the margin on the last item */
+            }
+
+            .navbar ul li a {
+                text-decoration: none;
+                color: #ffffff;
+                font-size: 18px; /* Slightly larger font */
+                font-weight: 600; /* Make the font bolder */
+                text-transform: uppercase; /* Uppercase for all links */
+                padding: 10px 15px; /* Increase padding for more clickable area */
+                transition: all 0.3s ease;
+                position: relative;
+            }
+
+                .navbar ul li a:hover {
+                    color: #00aaff; /* Change color on hover */
+                }
+
+                /* Underline hover effect */
+                .navbar ul li a::before {
+                    content: '';
+                    position: absolute;
+                    width: 0;
+                    height: 2px;
+                    bottom: 0;
+                    left: 0;
+                    background-color: #00aaff;
+                    visibility: hidden;
+                    transition: all 0.3s ease-in-out;
+                }
+
+                .navbar ul li a:hover::before {
+                    visibility: visible;
+                    width: 100%;
+                }
+
+
+/* Hero section styling */
+.hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80vh;
+    background-image: url('imges/hero-background.jpg');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.hero:before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+}
+
+.hero-content {
+    z-index: 1;
+    text-align: center;
+    color: #fff;
+}
+
+.hero-content h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+/* Button Styling */
+.cta-buttons .btn {
+    display: inline-block;
+    padding: 12px 30px;
+    background: linear-gradient(45deg, #00aaff, #0088cc);
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 10px;
+    border-radius: 50px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    transition: background 0.4s ease, transform 0.2s ease;
+}
+
+.cta-buttons .btn:hover {
+    background: linear-gradient(45deg, #0077cc, #0066aa);
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+}
+
+.cta-buttons .btn:active {
+    transform: translateY(0);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Key features section */
+.key-features {
+    display: flex;
+    justify-content: space-around;
+    padding: 60px 0;
+    background-color: #121212;
+}
+
+.feature {
+    text-align: center;
+    width: 30%;
+}
+
+.feature img {
+    width: 80px;
+    margin-bottom: 20px;
+}
+
+.feature h3 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.feature p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #bbb;
+}
+
+/* Footer (if needed) */
+footer {
+    text-align: center;
+    padding: 20px 0;
+    background-color: #0d0d0d;
+    color: #fff;
+    font-size: 14px;
+}

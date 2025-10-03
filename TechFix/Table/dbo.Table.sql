@@ -1,0 +1,6 @@
+﻿CREATE TABLE Users (
+    UserId INT PRIMARY KEY IDENTITY(1,1),
+    Username NVARCHAR(50) NOT NULL,
+    Password NVARCHAR(255) NOT NULL,
+    Email NVARCHAR(100) NOT NULL
+);

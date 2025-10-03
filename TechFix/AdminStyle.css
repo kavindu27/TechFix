@@ -1,0 +1,116 @@
+﻿/* General Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+.container {
+    width: 90%;
+    margin: 0 auto;
+    max-width: 1400px;
+}
+
+/* Header */
+header {
+    background-color: #007bff;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+    header h1 {
+        font-size: 2em;
+        font-weight: 600;
+        display: inline-block;
+    }
+
+.logout-btn {
+    float: right;
+    font-size: 1em;
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    background-color: #dc3545;
+    border-radius: 20px; /* Rounded button shape */
+    transition: background-color 0.3s;
+}
+
+    .logout-btn:hover {
+        background-color: #c82333;
+    }
+
+/* Dashboard Layout */
+.dashboard {
+    display: flex;
+    margin-top: 30px;
+    gap: 20px;
+}
+
+/* Sidebar Menu */
+.dashboard-menu {
+    width: 20%;
+    background-color: #343a40;
+    padding: 20px;
+    border-radius: 8px;
+    color: #adb5bd;
+    height: contain;
+}
+
+    .dashboard-menu ul {
+        list-style: none;
+    }
+
+        .dashboard-menu ul li {
+            margin-bottom: 15px;
+        }
+
+            .dashboard-menu ul li a {
+                text-decoration: none;
+                color: #ffffff; /* Changed text color for better contrast */
+                padding: 12px;
+                background-color: #495057; /* Dark background for better readability */
+                border-radius: 8px; /* Rounded edges */
+                display: block;
+                font-size: 1em;
+                font-weight: 500;
+                transition: background-color 0.3s, transform 0.2s; /* Added transition for hover effect */
+            }
+
+                .dashboard-menu ul li a:hover {
+                    background-color: #007bff;
+                    color: white;
+                    transform: scale(1.05); /* Slight scaling effect on hover */
+                }
+
+/* Dashboard Content */
+.dashboard-content {
+    flex-grow: 1;
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .dashboard {
+        flex-direction: column;
+    }
+
+    .logout-btn {
+        float: none;
+        display: block;
+        margin: 20px auto 0;
+    }
+}
